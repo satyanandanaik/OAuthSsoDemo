@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OAuthSsoDemo.Application/OAuthSsoDemo.Application.csproj" />
+    <Project Path="src/OAuthSsoDemo.Domain/OAuthSsoDemo.Domain.csproj" />
+    <Project Path="src/OAuthSsoDemo.Infrastructure/OAuthSsoDemo.Infrastructure.csproj" />
+    <Project Path="src/OAuthSsoDemo.Web/OAuthSsoDemo.Web.csproj" />
+  </Folder>
+</Solution>
